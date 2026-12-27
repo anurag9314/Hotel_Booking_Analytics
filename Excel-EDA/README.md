@@ -43,7 +43,9 @@ The objective is to identify booking trends, revenue patterns, customer behaviou
 
 `Hotel_Booking_EDA.xlsx` – Excel workbook containing the cleaned data, PivotTables, PivotCharts, and EDA insights.
 
-## Dashboard Preview
+## Excel Dashboard
 
-![Hotel Booking EDA Dashboard](Hotel_Booking_Dashboard.png)
+The following dashboard presents key insights from the hotel booking dataset.
+
+![Hotel Booking Analytics Dashboard](Dashboard.png)
 
